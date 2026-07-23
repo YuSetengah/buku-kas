@@ -1,4 +1,4 @@
-# 📖 Buku Kas — Pencatat Keuangan Bulanan
+# Buku Kas — Pencatat Keuangan Bulanan
 
 Aplikasi web untuk mencatat pemasukan dan pengeluaran bulanan, lengkap dengan
 visualisasi data (grafik garis, pie, dan batang). Dibangun dengan tampilan
