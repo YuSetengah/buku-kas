@@ -1,0 +1,139 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Light (default) — Nothing OS inspired: true white/black, hairline lines, single red accent */
+  --color-ink: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-2: #fafafa;
+  --color-line: #e2e2e2;
+  --color-paper: #111111;
+  --color-paper-dim: #8f8f8f;
+  --color-gold: #ff2e2e;
+  --color-gold-dim: #d31f1f;
+  --color-income: #2f8f4e;
+  --color-expense: #ff2e2e;
+}
+
+:root[data-theme="dark"] {
+  --color-ink: #000000;
+  --color-surface: #000000;
+  --color-surface-2: #0c0c0c;
+  --color-line: #262626;
+  --color-paper: #f2f2f2;
+  --color-paper-dim: #7a7a7a;
+  --color-gold: #ff453a;
+  --color-gold-dim: #ff8078;
+  --color-income: #5fd67f;
+  --color-expense: #ff453a;
+}
+
+html {
+  color-scheme: light dark;
+}
+
+body {
+  background-color: var(--color-ink);
+  color: var(--color-paper);
+  font-family: var(--font-body);
+  background-image: radial-gradient(color-mix(in srgb, var(--color-paper-dim) 22%, transparent) 1px, transparent 1px);
+  background-size: 26px 26px;
+  min-height: 100vh;
+  position: relative;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+}
+
+::selection {
+  background: var(--color-gold);
+  color: #ffffff;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-ink);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-line);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-paper-dim);
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: 0.03em;
+}
+.font-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* --- Nothing-OS-inspired primitives --- */
+/* Flat panel: no shadow, hairline border, generous rounding */
+.panel {
+  border: 1px solid var(--color-line);
+  border-radius: 22px;
+  background-color: var(--color-surface);
+}
+.panel-sm {
+  border: 1px solid var(--color-line);
+  border-radius: 14px;
+  background-color: var(--color-surface);
+}
+.panel-dashed {
+  border-style: dashed;
+}
+
+/* Pill control: minimal outline button, fills solid on active state */
+.pill {
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+.pill:hover {
+  border-color: var(--color-paper-dim);
+}
+.pill-active {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  border-color: var(--color-paper);
+}
+.pill-active-income {
+  background-color: var(--color-income);
+  color: var(--color-ink);
+  border-color: var(--color-income);
+}
+.pill-active-expense {
+  background-color: var(--color-expense);
+  color: var(--color-ink);
+  border-color: var(--color-expense);
+}
+
+/* Signature red dot — the one accent, used sparingly like the Glyph indicator */
+.dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background-color: var(--color-gold);
+  flex-shrink: 0;
+}
+
+/* Hairline divider row */
+.hairline-t {
+  border-top: 1px solid var(--color-line);
+}
+.hairline-b {
+  border-bottom: 1px solid var(--color-line);
+}
