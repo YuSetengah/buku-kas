@@ -9,7 +9,7 @@ pemisah seperti kertas akuntansi.
 ![tech](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=fff)
 ![tech](https://img.shields.io/badge/TailwindCSS-4-06B6D4?logo=tailwindcss&logoColor=fff)
 
-## ✨ Fitur
+##  Fitur
 
 - **Input transaksi** — catat pemasukan/pengeluaran dengan tanggal, kategori,
   jumlah, dan catatan bebas.
@@ -20,15 +20,15 @@ pemisah seperti kertas akuntansi.
 - **Ringkasan otomatis** — total pemasukan, pengeluaran, dan saldo bersih
   bulan berjalan.
 - **Visualisasi data**:
-  - 📈 **Grafik garis** — tren saldo kumulatif sepanjang tahun.
-  - 📊 **Grafik batang** — perbandingan pemasukan vs pengeluaran per bulan.
-  - 🥧 **Grafik pie** — rincian pengeluaran per kategori pada bulan terpilih.
+  - **Grafik garis** — tren saldo kumulatif sepanjang tahun.
+  - **Grafik batang** — perbandingan pemasukan vs pengeluaran per bulan.
+  -  **Grafik pie** — rincian pengeluaran per kategori pada bulan terpilih.
 - **Data tersimpan lokal** — semua data disimpan di `localStorage` browser,
   tidak ada server/backend, privasi terjaga.
 - **Contoh data** — tombol "Muat contoh data" untuk mencoba aplikasi tanpa
   input manual dulu.
 
-## 🚀 Menjalankan secara lokal
+##  Menjalankan secara lokal
 
 Prasyarat: [Node.js](https://nodejs.org) versi 18 ke atas.
 
@@ -49,7 +49,7 @@ npm run build   # hasil ada di folder dist/
 npm run preview # preview hasil build
 ```
 
-## 🛠️ Tech stack
+##  Tech stack
 
 - [React 19](https://react.dev) + [Vite](https://vite.dev) — UI & tooling
 - [Tailwind CSS v4](https://tailwindcss.com) — styling (via plugin Vite)
@@ -57,7 +57,7 @@ npm run preview # preview hasil build
 - [date-fns](https://date-fns.org) — utilitas tanggal
 - [lucide-react](https://lucide.dev) — ikon
 
-## 📁 Struktur project
+##  Struktur project
 
 ```
 src/
@@ -77,7 +77,7 @@ src/
 └── index.css                 # design tokens (warna, font)
 ```
 
-## 💡 Ide pengembangan lanjutan
+##  Ide pengembangan lanjutan
 
 - Ekspor data ke CSV/Excel.
 - Filter berdasarkan rentang tanggal kustom.
@@ -85,6 +85,6 @@ src/
 - Anggaran (budget) per kategori dengan notifikasi saat mendekati batas.
 - Sinkronisasi ke backend (Supabase/Firebase) agar data lintas perangkat.
 
-## 📄 Lisensi
+## Lisensi
 
 MIT — bebas dipakai, dimodifikasi, dan dikembangkan lebih lanjut.
